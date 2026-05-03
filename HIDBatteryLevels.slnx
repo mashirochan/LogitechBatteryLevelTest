@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GHubWebsocket/GHubWebsocket.csproj" Id="4e04ee47-8264-4a8d-b6ff-a55da8b3ee5e" />
+  <Project Path="HIDBatteryLevels/HIDBatteryLevels.csproj" />
+</Solution>
